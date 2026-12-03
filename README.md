@@ -14,6 +14,13 @@ on [make.fun](https://make.fun/).
 
 > My therapist says I self-sabotage when things get serious. Your interview counted, so I dropped you — it's not you, it's my firmware.
 
+## Why it lands
+
+The setup sounds like a therapy session, the stakes are a job interview,
+and the punchline blames firmware — the one thing a router can never fix
+about itself. It is the router's voice all the way down: no human would
+say "it's not you, it's my firmware."
+
 ## How it works
 
 `main.py` writes the single line to `/output/entry.txt` (133 characters,

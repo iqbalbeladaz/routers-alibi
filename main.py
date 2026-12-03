@@ -19,16 +19,29 @@ LINE = (
 assert 1 <= len(LINE) <= 140, f"line is {len(LINE)} chars, must be 1-140"
 
 
+# Anatomy of the excuse: therapy-speak setup ("My therapist says ..."),
+# a high-stakes moment (the interview), then the swerve — the router
+# confesses to self-sabotage and pins it on its firmware. The em dash
+# is the shrug: the sentence pivots there from apology to punchline.
+
+
+def validate_line(line: str) -> str:
+    """Keep the entry inside the sponsor's cap: 1-140 chars, one line."""
+    assert "\n" not in line, "entry must be a single line"
+    assert 1 <= len(line) <= 140, f"line is {len(line)} chars, must be 1-140"
+    return line
+
+
 def main() -> None:
     # One line, one file, no surprises: the entry is exactly LINE, verified
     # to be within the 140-character cap before anything is written.
-    assert 1 <= len(LINE) <= 140, f"line is {len(LINE)} chars, must be 1-140"
+    line = validate_line(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
+        f.write(line)
     written = open("/output/entry.txt", encoding="utf-8").read()
-    assert written == LINE, "entry.txt does not match the line"
-    print(f"Wrote {len(LINE)}-char entry to /output/entry.txt")
+    assert written == line, "entry.txt does not match the line"
+    print(f"Wrote {len(line)}-char entry to /output/entry.txt")
 
 
 if __name__ == "__main__":
