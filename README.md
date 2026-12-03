@@ -5,8 +5,9 @@
 [![Reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/iqbalbeladaz/routers-alibi/reward.svg)](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
 
 One funny line, 140 characters or fewer, spoken in the voice of a WiFi router
-explaining why it dropped the connection at exactly the wrong moment — an
-entry for [The Router's Alibi](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
+explaining why it dropped the connection at exactly the wrong moment — part
+therapy-speak, part firmware shrug. An entry for
+[The Router's Alibi](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
 on [make.fun](https://make.fun/).
 
 ## The line
